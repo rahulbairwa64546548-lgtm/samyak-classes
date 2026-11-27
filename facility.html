@@ -1,162 +1,108 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>samyakofficial.com</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#12345a">
+    <title>Facilities | Samyak Computer Coaching</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
-        <link rel="stylesheet" href="style.css?v=mobile"></link>
+    <link rel="stylesheet" href="style.css?v=professional">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous" defer></script>
 </head>
 <body>
     <div class="container">
-         <!-- header -->
-        <div class="header">
-            <div class="logo col-2 d-inline-block">
-                <img src="img/computer.jpg"/>
-            </div>
-            <div class="name col-7 d-inline-block">
-                <h1><a href="samyak web.html">Samyak computer Coaching</a></h1>
-            </div>
-            <div class="searchbar col-3 d-inline-block">
-                <input type="text" placeholder="search..."/>
-            </div>
-        </div>
-        <!-- navbar -->
-        <div class="navbar">
-            <ul class="nav nav-pills nav-fill">
-                <li class="col-3 nav-item">
-                    <a class="nav-link " aria-current="page" href="samyak web.html">Home</a>
-                </li>
-                <li class="col-3 nav-item">
-                    <a class="nav-link" href="facility.html">Facility</a>
-                </li>
-                <li class="col-3 nav-item">
-                    <a class="nav-link" href="contact.html">Contact</a>
-                </li>
-                <li class="col-3 nav-item">
-                    <a class="nav-link " href="about.html" tabindex="-1" aria-disabled="true">About</a>
-                </li>
-            </ul>
-        </div>
-        <div class="facility-title col-12 position-relative">
-            <img src="img/table desk.jpg"/>
-            <h1 class="position-absolute">Our Facilities</h1>
-            <h5>Samyak Computer Coaching mein students ko <br>
-                best Facilities provide ki jati hain.</h5>
-        </div>
+        <header class="header">
+            <a class="logo" href="index.html" aria-label="Samyak Computer Coaching home">
+                <img src="img/computer.jpg" alt="Samyak Computer Coaching logo">
+            </a>
+            <div class="name"><h1><a href="index.html">Samyak Computer Coaching</a></h1></div>
+        </header>
 
-        <!-- cards-A-->
+        <nav class="navbar navbar-expand-md" aria-label="Main navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#facilityNavigation" aria-controls="facilityNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="facilityNavigation">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="facility.html" aria-current="page">Facilities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                </ul>
+            </div>
+        </nav>
 
-        <div class="facility-card-A col-4 justify-content-center d-inline-block" style="width: 18rem;">
-              <img src="img/computer icon.jpg" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h3 class="card-title">Computer Lab</h3>
-                <p class="card-text">Students ke liya practical computer trining ki facility.</p>
-            </div>
-        </div>
-        <div class="facility-card-A col-4 justify-content-center d-inline-block" style="width: 18rem;">
-              <img src="img/expert teacher.jpg" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h3 class="card-title">Expert Teachers</h3>
-                <p class="card-text">Experienced teachers ke through proper guidance milti hai.</p>
-            </div>
-        </div>
-        <div class="facility-card-A col-4 justify-content-center d-inline-block" style="width: 18rem;">
-              <img src="img/books.png" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h3 class="card-title">Study Material</h3>
-                <p class="card-text">Students ko course ke according useful study matrial milta hai.</p>
-            </div>
-        </div> 
-        
-        <!-- cards-B -->
+        <main>
+            <section class="page-hero" aria-labelledby="facility-heading">
+                <img src="img/table desk.jpg" alt="">
+                <h1 id="facility-heading">Our Facilities</h1>
+                <h5>Everything students need to practise, learn and grow.</h5>
+            </section>
 
-        <div class="facility-card-B col-4 d-inline-block" style="width: 18rem;">
-              <img src="img/practicelogo.jpg" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h3 class="card-title">Practical Traning</h3>
-                <p class="card-text">Theory ke sath practical computer traning per focus.</p>
-            </div>
-        </div>
-        <div class="facility-card-B col-4 d-inline-block" style="width: 18rem;">
-              <img src="img/free wi-fi.png" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h3 class="card-title">Free Internet</h3>
-                <p class="card-text">online learning aur practical work ke liya internet facility.</p>
-            </div>
-        </div>
-        <div class="facility-card-B col-4 d-inline-block" style="width: 18rem;">
-              <img src="img/skill.jfif" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h3 class="card-title">Regular Practice</h3>
-                <p class="card-text">Students ke skill development ke liya regular practice aur texts.</p>
-            </div>
-        </div>
-
-                <!-- footer -->
-
-        <div class="footer row h-40 background-color">
-            <div class="col-4">
-                    <ul class="list-group text-center">
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">About</a></li>
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">Courses</a></li>
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">Faculty</a></li>
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">Contact</a></li>
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">Services</a></li>
-                    </ul>
-            </div>
-            <div class="col-4">
-                    <table class="table table-borderless ">
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">instagram</a></td>
-                        </tr>
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">youtube</a></td>
-                        </tr>
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">whatsapp</a></td>
-                        </tr>
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">facebook</a></td>
-                        </tr>
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">telegram</a></td>
-                        </tr>
-                    </table>
+            <section class="team-section" aria-label="Learning facilities">
+                <div class="facility-grid">
+                    <article class="facility-card">
+                        <img src="img/computer icon.jpg" class="card-img-top" alt="Computer lab">
+                        <div class="card-body">
+                            <h2 class="card-title">Computer Lab</h2>
+                            <p class="card-text">Hands-on computer practice in a dedicated learning space.</p>
+                        </div>
+                    </article>
+                    <article class="facility-card">
+                        <img src="img/expert teacher.jpg" class="card-img-top" alt="Teacher providing guidance">
+                        <div class="card-body">
+                            <h2 class="card-title">Expert Teachers</h2>
+                            <p class="card-text">Experienced teachers provide guidance throughout your learning.</p>
+                        </div>
+                    </article>
+                    <article class="facility-card">
+                        <img src="img/books.png" class="card-img-top" alt="Study books">
+                        <div class="card-body">
+                            <h2 class="card-title">Study Material</h2>
+                            <p class="card-text">Course-related material helps you review and reinforce lessons.</p>
+                        </div>
+                    </article>
+                    <article class="facility-card">
+                        <img src="img/practicelogo.jpg" class="card-img-top" alt="Practical computer training">
+                        <div class="card-body">
+                            <h2 class="card-title">Practical Training</h2>
+                            <p class="card-text">Combine classroom learning with practical computer exercises.</p>
+                        </div>
+                    </article>
+                    <article class="facility-card">
+                        <img src="img/free wi-fi.png" class="card-img-top" alt="Internet access">
+                        <div class="card-body">
+                            <h2 class="card-title">Internet Access</h2>
+                            <p class="card-text">Internet access supports online learning and practical work.</p>
+                        </div>
+                    </article>
+                    <article class="facility-card">
+                        <img src="img/skill.jfif" class="card-img-top" alt="Skill development practice">
+                        <div class="card-body">
+                            <h2 class="card-title">Regular Practice</h2>
+                            <p class="card-text">Build confidence and develop your skills with regular practice.</p>
+                        </div>
+                    </article>
                 </div>
-                <div class="col-4">
-                    <table class="table table-borderless text-white ">
-                        <tr>
-                            <td>abbress:</td>
-                            <td>samyak computer</td>
-                        </tr>
-                        <tr>
-                            <td></td>
-                            <td>vatika road</td>
-                        </tr>
-                        <tr>
-                            <td></td>
-                            <td>near kd public school</td>
-                        </tr>
-                        <tr>
-                            <td>pin code:</td>
-                            <td>304802</td>
-                        </tr>
-                        <tr>
-                            <td>email:</td>
-                            <td>info@samyakinfoteck.com</td>
-                        </tr>
-                    </table>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-inner">
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="facility.html">Facilities</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <div class="footer-contact">
+                    <a href="tel:+918890640496">8890640496</a>
+                    <span aria-hidden="true"> · </span>
+                    <a href="mailto:info@samyakkc.com">info@samyakkc.com</a>
+                    <div>Vatika Road, near KD Public School · 304802</div>
                 </div>
             </div>
-        </div>
-
+        </footer>
     </div>
 </body>
 </html>

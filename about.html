@@ -1,143 +1,87 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>samyakofficial.com</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#12345a">
+    <title>About Us | Samyak Computer Coaching</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
-        <link rel="stylesheet" href="style.css?v=mobile"></link>
+    <link rel="stylesheet" href="style.css?v=professional">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous" defer></script>
 </head>
 <body>
     <div class="container">
-         <!-- header -->
-        <div class="header">
-            <div class="logo col-2 d-inline-block">
-                <img src="img/computer.jpg"/>
-            </div>
-            <div class="name col-7 d-inline-block">
-                <h1><a href="samyak web.html">Samyak computer Coaching</a></h1>
-            </div>
-            <div class="searchbar col-3 d-inline-block">
-                <input type="text" placeholder="search..."/>
-            </div>
-        </div>
-        <!-- navbar -->
-        <div class="navbar">
-            <ul class="nav nav-pills nav-fill">
-                <li class="col-3 nav-item">
-                    <a class="nav-link" aria-current="page" href="samyak web.html">Home</a>
-                </li>
-                <li class="col-3 nav-item">
-                    <a class="nav-link" href="facility.html">Facility</a>
-                </li>
-                <li class="col-3 nav-item">
-                    <a class="nav-link" href="contact.html">Contact</a>
-                </li>
-                <li class="col-3 nav-item">
-                    <a class="nav-link " href="about.html" tabindex="-1" aria-disabled="true">About</a>
-                </li>
-            </ul>
-        </div>
-        <div class="contact-title col-12">
-            <img src="img/table desk.jpg" alt="Contact"/>
-            <div class="contact-text">
-                <h1>About Us</h1>
-                <h5>Learn today,Build your Future Tomorrow</h5>
-            </div>
-        </div>
-        
-        <!-- about coaching -->
-         <div class="about-coaching col-md-6">
-            <h4>About Us</h4>
-            <h3>Samyak Computer Coaching Center</h3>
-            <p>studnets ko computer education aur practical skills provide karne
-                liya banya gya hai.hamara focus students ko easy language mein computer 
-                technology samjna aur practical knowledge dena hai.
-            </p>
-            <h3>why Choose Us?</h3>
-            <ul type="disc">
-                <li>Experienced Faculty</li>
-                <li>Latest Computer Skills</li>
-                <li>Practice Learning</li>
-                <li>Carrer Oriented Traning</li>
-            </ul>
-         </div>
-         <div class="about-image col-md-6">
-            <img src="img/samyak reception.jfif"/>
-         </div>
-         <!-- our mission -->
-        <div class="about-mission col-md-12">
-            <h3>Our Mission</h3>
-            <p>"Our Mission is provide quality computer education <br>
-                and help students gain practical skills for a successful."
-            </p>
-            <img src="img/mission logo.jfif"/>
-         </div>
+        <header class="header">
+            <a class="logo" href="index.html" aria-label="Samyak Computer Coaching home">
+                <img src="img/computer.jpg" alt="Samyak Computer Coaching logo">
+            </a>
+            <div class="name"><h1><a href="index.html">Samyak Computer Coaching</a></h1></div>
+        </header>
 
-         <!-- footer -->
+        <nav class="navbar navbar-expand-md" aria-label="Main navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#aboutNavigation" aria-controls="aboutNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="aboutNavigation">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="facility.html">Facilities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html" aria-current="page">About</a></li>
+                </ul>
+            </div>
+        </nav>
 
-         <div class="footer row h-40 background-color">
-            <div class="col-4">
-                    <ul class="list-group text-center">
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">About</a></li>
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">Courses</a></li>
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">Faculty</a></li>
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">Contact</a></li>
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">Services</a></li>
+        <main>
+            <section class="page-hero" aria-labelledby="about-heading">
+                <img src="img/table desk.jpg" alt="">
+                <h1 id="about-heading">About Samyak</h1>
+                <h5>Learn today. Build your future tomorrow.</h5>
+            </section>
+
+            <section class="about-layout" aria-labelledby="about-center-heading">
+                <div class="about-coaching">
+                    <h4>About Us</h4>
+                    <h2 id="about-center-heading">Samyak Computer Coaching Center</h2>
+                    <p>Samyak Computer Coaching helps students build computer knowledge and practical skills. Our focus is on explaining technology in an approachable way and giving students the opportunity to practise what they learn.</p>
+                    <h3>Why choose us?</h3>
+                    <ul>
+                        <li>Guidance from experienced teachers</li>
+                        <li>Practical, hands-on learning</li>
+                        <li>Regular opportunities to practise</li>
+                        <li>Career-oriented computer skills</li>
                     </ul>
-            </div>
-            <div class="col-4">
-                    <table class="table table-borderless ">
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">instagram</a></td>
-                        </tr>
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">youtube</a></td>
-                        </tr>
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">whatsapp</a></td>
-                        </tr>
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">facebook</a></td>
-                        </tr>
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">telegram</a></td>
-                        </tr>
-                    </table>
                 </div>
-                <div class="col-4">
-                    <table class="table table-borderless text-white ">
-                        <tr>
-                            <td>abbress:</td>
-                            <td>samyak computer</td>
-                        </tr>
-                        <tr>
-                            <td></td>
-                            <td>vatika road</td>
-                        </tr>
-                        <tr>
-                            <td></td>
-                            <td>near kd public school</td>
-                        </tr>
-                        <tr>
-                            <td>pin code:</td>
-                            <td>304802</td>
-                        </tr>
-                        <tr>
-                            <td>email:</td>
-                            <td>info@samyakinfoteck.com</td>
-                        </tr>
-                    </table>
-                </div>
-            </div>
-        </div>
+                <figure class="about-image">
+                    <img src="img/samyak reception.jfif" alt="Reception at Samyak Computer Coaching">
+                </figure>
+            </section>
 
+            <section class="about-mission" aria-labelledby="mission-heading">
+                <div class="mission-copy">
+                    <h2 id="mission-heading">Our Mission</h2>
+                    <p>To provide quality computer education and help students gain practical skills for a successful future.</p>
+                </div>
+                <img src="img/mission logo.jfif" alt="" aria-hidden="true">
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-inner">
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="facility.html">Facilities</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <div class="footer-contact">
+                    <a href="tel:+918890640496">8890640496</a>
+                    <span aria-hidden="true"> · </span>
+                    <a href="mailto:info@samyakkc.com">info@samyakkc.com</a>
+                    <div>Vatika Road, near KD Public School · 304802</div>
+                </div>
+            </div>
+        </footer>
     </div>
 </body>
 </html>

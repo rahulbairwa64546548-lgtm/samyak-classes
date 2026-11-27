@@ -1,192 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>samyakofficial.com</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#12345a">
+    <title>Contact | Samyak Computer Coaching</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
-        <link rel="stylesheet" href="style.css?v=mobile"></link>
+    <link rel="stylesheet" href="style.css?v=professional">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous" defer></script>
 </head>
 <body>
     <div class="container">
-         <!-- header -->
-        <div class="header">
-            <div class="logo col-2 d-inline-block">
-                <img src="img/computer.jpg"/>
-            </div>
-            <div class="name col-7 d-inline-block">
-                <h1><a href="samyak web.html">Samyak computer Coaching</a></h1>
-            </div>
-            <div class="searchbar col-3 d-inline-block">
-                <input type="text" placeholder="search..."/>
-            </div>
-        </div>
-        <!-- navbar -->
-        <div class="navbar">
-            <ul class="nav nav-pills nav-fill">
-                <li class="col-3 nav-item">
-                    <a class="nav-link " aria-current="page" href="samyak web.html">Home</a>
-                </li>
-                <li class="col-3 nav-item">
-                    <a class="nav-link" href="facility.html">Facility</a>
-                </li>
-                <li class="col-3 nav-item">
-                    <a class="nav-link" href="contact.html">Contact</a>
-                </li>
-                <li class="col-3 nav-item">
-                    <a class="nav-link" href="about.html" tabindex="-1" aria-disabled="true" >About</a>
-                </li>
-            </ul>
-        </div>
-        <div class="contact-title col-12">
-            <img src="img/table desk.jpg" alt="Contact"/>
-            <div class="contact-text">
-                <h1>Contact Us</h1>
-                <h5>we'd love to hear from you</h5>
-            </div>
-        </div>
+        <header class="header">
+            <a class="logo" href="index.html" aria-label="Samyak Computer Coaching home">
+                <img src="img/computer.jpg" alt="Samyak Computer Coaching logo">
+            </a>
+            <div class="name"><h1><a href="index.html">Samyak Computer Coaching</a></h1></div>
+        </header>
 
-        <!-- conatct cards -->
-         <!-- address -->
-
-        <div class="contact-card col-3" style="width: 15rem;">
-          <img src="img/adderss icon.jfif" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="contact-title">Our Location</h5>
-                <p class="card-text">Vatika Road<br>
-                                    Jaipur Rajasthan</p>
+        <nav class="navbar navbar-expand-md" aria-label="Main navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#contactNavigation" aria-controls="contactNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="contactNavigation">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="facility.html">Facilities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                </ul>
             </div>
-        </div>
-        
-        <!-- phone number -->
-         <div class="contact-card col-3" style="width: 15rem;">
-          <img src="img/call logo.jpg" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="contact-title">Contact Number</h5>
-                <p class="card-text">8890640496</p>
-            </div>
-        </div>
+        </nav>
 
-        <!-- email -->
-         <div class="contact-card col-3" style="width: 15rem;">
-          <img src="img/email logo.webp" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="contact-title">Email Us</h5>
-                <p class="card-text">info@samyakkc.com</p>
-            </div>
-        </div>
-
-        <!-- opning time -->
-         <div class="contact-card col-3" style="width: 15rem;">
-          <img src="img/time logo.png" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="contact-title">Opning Hours</h5>
-                <p class="card-text">Mon-sat<br>
-                                    9:00 AM - 7:00 PM</p>
-            </div>
-        </div>
-
-        <!-- form -->
-        
-        <div class="enquiry col-6">
-            <table class="table table-borderless">
-            <tr>
-                <td colspan="2">Send Us a Massage</td>
-            </tr>
-            <tr>
-                <td><input type="text" name="nm" placeholder=" Your Name"></td>
-
-                <td><input type="email" name="email" placeholder=" Your Email"></td>
-            </tr>
-            <tr>
-                <td><input type="tel" name="phone" placeholder=" Phone Number"></td>
-
-                <td>
-                    <select class="form-select" name="course">
-                        <option selected>Select Course</option>
-                        <option>Basic Computer</option>
-                        <option>Digital marketing</option>
-                        <option>web desiginig</option>
-                        <option>web development</option>
-                    </select>
-                </td>
-            </tr>
-            <tr>
-                <td colspan="2"><textarea name="msg" placeholder=" Your Massage"></textarea></td>
-            </tr>           
-            <tr>
-                <td><input type="submit" class="btn btn-secondary" value="Send Massage"/></td>
-            </tr>
-        </table> 
-        </div>
-        <div class="enquiry-image col-6">
-            <img src="img/samyak classes.png"/>
-        </div>
-
-                <!-- footer -->
-
-        <div class="footer row h-40 background-color">
-            <div class="col-4">
-                    <ul class="list-group text-center">
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">About</a></li>
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">Courses</a></li>
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">Faculty</a></li>
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">Contact</a></li>
-                        <li class="list-group-item bg-transparent border-0"><a href="" class="text-white text-decoration-none">Services</a></li>
-                    </ul>
-            </div>
-            <div class="col-4">
-                    <table class="table table-borderless ">
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">instagram</a></td>
-                        </tr>
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">youtube</a></td>
-                        </tr>
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">whatsapp</a></td>
-                        </tr>
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">facebook</a></td>
-                        </tr>
-                        <tr>
-                            <td><a href=""><img src=""/></a></td>
-                            <td><a href="" class="text-white text-decoration-none">telegram</a></td>
-                        </tr>
-                    </table>
+        <main>
+            <section class="page-hero" aria-labelledby="contact-heading">
+                <img src="img/table desk.jpg" alt="">
+                <div class="contact-text">
+                    <h1 id="contact-heading">Contact Us</h1>
+                    <h5>We'd love to hear from you.</h5>
                 </div>
-                <div class="col-4">
-                    <table class="table table-borderless text-white ">
-                        <tr>
-                            <td>abbress:</td>
-                            <td>samyak computer</td>
-                        </tr>
-                        <tr>
-                            <td></td>
-                            <td>vatika road</td>
-                        </tr>
-                        <tr>
-                            <td></td>
-                            <td>near kd public school</td>
-                        </tr>
-                        <tr>
-                            <td>pin code:</td>
-                            <td>304802</td>
-                        </tr>
-                        <tr>
-                            <td>email:</td>
-                            <td>info@samyakinfoteck.com</td>
-                        </tr>
-                    </table>
+            </section>
+
+            <section class="contact-info-grid" aria-label="Contact details">
+                <article class="contact-card">
+                    <img src="img/adderss icon.jfif" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h2 class="contact-title">Our Location</h2>
+                        <p class="card-text">Vatika Road, near KD Public School<br>304802</p>
+                    </div>
+                </article>
+                <article class="contact-card">
+                    <img src="img/call logo.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h2 class="contact-title">Call Us</h2>
+                        <p class="card-text"><a href="tel:+918890640496">8890640496</a></p>
+                    </div>
+                </article>
+                <article class="contact-card">
+                    <img src="img/email logo.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h2 class="contact-title">Email Us</h2>
+                        <p class="card-text"><a href="mailto:info@samyakkc.com">info@samyakkc.com</a></p>
+                    </div>
+                </article>
+                <article class="contact-card">
+                    <img src="img/time logo.png" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h2 class="contact-title">Opening Hours</h2>
+                        <p class="card-text">Monday–Saturday<br>9:00 AM–7:00 PM</p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="contact-actions" aria-label="Get in touch">
+                <h2 class="section-heading">Get in touch</h2>
+                <p class="section-lead">Call us during opening hours or send an email and we will be happy to help.</p>
+                <a class="btn btn-primary" href="tel:+918890640496">Call 8890640496</a>
+                <a class="btn btn-outline-primary" href="mailto:info@samyakkc.com">Send an email</a>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-inner">
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="facility.html">Facilities</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <div class="footer-contact">
+                    <a href="tel:+918890640496">8890640496</a>
+                    <span aria-hidden="true"> · </span>
+                    <a href="mailto:info@samyakkc.com">info@samyakkc.com</a>
+                    <div>Vatika Road, near KD Public School · 304802</div>
                 </div>
             </div>
-        </div>
-
+        </footer>
     </div>
 </body>
 </html>
