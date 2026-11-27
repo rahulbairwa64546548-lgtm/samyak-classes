@@ -1,0 +1,244 @@
+/* home page  */
+.header{
+    background: rgb(10, 10, 165);
+    height: 130px;
+}
+.logo{
+    height:100px;
+    width:100px;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+.logo img{
+    height:100px;
+    width:100px;
+    border-radius: 50px;
+}
+.name a{
+    font-family: bold;
+    padding-top: 25px;
+    padding-left: 130px;
+    color: aliceblue;
+    text-decoration: none;
+}
+.searchbar{
+    padding-left: 80px;
+}
+.searchbar input{
+    width: 230px;
+    height: 40px;
+    box-shadow: 0px 0px 20px rgb(1, 10, 9);
+    border-radius: 10px;
+}
+.navbar{
+    width: 100%;
+    height: 60px;
+    background:rgb(26, 30, 68);
+    padding-left: 20px;
+    
+}
+.carosel-item{
+    height: 500px;
+}
+.carosel-item img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+.card{
+    
+    margin-top: 30px;
+    margin-left: 60px;
+    padding: 20px;
+}
+.card .btn{
+    width: 220px;
+    font-size: 15px;
+    margin-left:-20px;
+    margin-top: 10px;
+    background-color: rgb(6, 6, 107);
+}
+.footer{
+    width: 100%;
+    height: 50%;
+    background: rgb(34, 31, 31) ;
+    margin: 20px;
+    margin-left: 0px;
+    padding: 20px;
+}
+
+/* facility page */
+
+.facility-title{
+    margin-top: 0px;
+}
+.facility-title img{
+    position:absolute;
+    width: 100%;
+    opacity: 0.6;
+    
+}
+.facility-title h1{
+    position:relative;
+    padding-left: 35%;
+    padding-top: 120px;
+    color: rgb(10, 10, 165);
+    font-size: 60px;
+    font-family: bold;
+    text-shadow: 5px 5px 5px rgb(189, 94, 94);
+}
+.facility-title h5{
+    text-align: center;
+    padding-top: 200px;
+    color: #000000;
+    font-weight: 600;
+}
+.facility-card-A{
+    margin-top: 200px;
+    margin-left: 55px;
+    padding: 10px;
+}
+.facility-card-B{
+    margin-left: 55px;
+}
+
+
+/* contact page */
+
+.contact-title{
+    position: relative;
+    width: 100%;
+
+}
+.contact-title img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    opacity: 0.6;
+}
+.contact-text{
+    position:absolute;
+    top: 25px;
+    left: 25px;
+    margin-left: 400px;
+    margin-top: 100px;
+    font-family: bold;
+    text-shadow: 4px 4px 5px rgb(124, 21, 21);
+}
+.contact-text h1{
+    text-align: center;
+    font-size: 60px;
+    color: rgb(10, 10, 165);
+}
+
+.contact-card{
+    margin-top: 50px;
+    display: block;
+    float: left;
+    margin-left: 36px;
+    
+}
+.card-img-top{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    margin-left: 10px;
+}
+.card-body h5{
+    font-weight: 700;
+    color: rgb(10, 10, 165);
+}
+.enquiry td{
+    padding: 10px;
+}
+.enquiry input,
+.enquiry select,
+.enquiry textarea{
+    width: 100%;
+    height: 30px;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 15px;
+    
+}
+.enquiry textarea{
+    height: 120px;
+    width: 100%;
+    resize:none;
+}
+.enquiry tr:first-child td{
+    text-align: center;
+    background-color: rgb(10, 10, 165);
+    color: white;
+    padding: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px 5px 0px 0px;
+}
+.btn{
+    background-color: rgb(10, 10, 165);
+    color:white;
+    padding: 10px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    margin-left: 120px;
+}
+.enquiry-image{
+    margin-left: 680px;
+    margin-top: -500px;
+}
+
+/* about page */
+
+.about-coaching h4{
+    margin-top: 50px;
+    background-color:rgb(10, 10, 165);
+    height: 40px;
+    width: 150px;
+    text-align: center;
+    font-weight: 600;
+    padding-top: 5px;
+    border-radius: 19px;
+    color: antiquewhite;
+}
+.about-coaching h3{
+    font-weight: 600;
+    color: rgb(10, 10, 165);
+}
+.about-coaching p{
+    font-weight: 500;
+}
+.about-coaching li{
+    margin-top: 15px;
+    color: rgb(131, 54, 9);
+    font-weight: 550;
+}
+.about-image{
+    margin-left: 590px;
+    margin-top: -350px;
+}
+.about-mission{
+    background-color:rgb(19, 19, 29) ;
+    margin-top: 50px;
+    padding-left: 260px;
+    padding-top: 30px;
+    height: 150px;
+    width: 100%;
+    font-style: italic;
+}
+.about-mission h3{
+    font-weight: 600;
+    color:#9fb5d6
+}
+.about-mission p{
+    color: antiquewhite;
+}
+.about-mission img{
+    height: 100px;
+    width: 100px;
+    margin-top: -140px;
+    margin-left: -150px;
+    border-radius: 10px;
+}
